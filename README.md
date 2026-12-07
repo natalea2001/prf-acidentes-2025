@@ -75,6 +75,17 @@ prf-acidentes-2025/
 
 *Estrutura planejada, sujeita a alterações durante o desenvolvimento.*
 
+## Dashboard — Power BI
+
+O projeto conta com um dashboard interativo desenvolvido
+no Power BI, com análises dos acidentes de trânsito
+registrados pela Polícia Rodoviária Federal em 2025.
+
+O arquivo do painel está disponível para download
+
+Para interagir com o painel, é necessário abrir o arquivo
+`.pbix` no Power BI Desktop.
+
 ## Status do projeto
 
 Em desenvolvimento.
